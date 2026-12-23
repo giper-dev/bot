@@ -1,6 +1,6 @@
 {
   "name": "giper_bot",
-  "version": "0.0.20261222144342",
+  "version": "0.0.20261223143213",
   "exports": {
     "node": {
       "import": "./node.mjs",
